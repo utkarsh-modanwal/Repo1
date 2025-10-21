@@ -8,7 +8,7 @@ int main() {
 
     if (num%2==0)
     {cout << "Even number";
-        /* code */
+        /* code 122343*/
     }
     else {
         cout << " Odd number 122323";
